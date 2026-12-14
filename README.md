@@ -62,9 +62,13 @@ Add this to `claude_desktop_config.json`:
 
 ## Skills
 
-`skills/workday` adds a `/workday` command that splits a resume into Workday application fields: the top 5 experience entries (projects included) and a skills list, as plain text to paste in. It works on an attached resume, one from the resume folder (`/workday Citi`), or the one you were just discussing.
+The repository is also a plugin named `resuman`, a set of skills for working with resumes and applications.
 
-To install it, copy `skills/workday` into your personal skills folder.
+| Command | What it does |
+| --- | --- |
+| `/resuman:workday` | Splits a resume into Workday application fields: the top 5 experience entries (projects included) and a skills list, as plain text to paste in. It works on an attached resume, one from the resume folder (`/resuman:workday Citi`), or the one you were just discussing. |
+
+To install it, copy the `.claude-plugin` and `skills` folders into `~/.claude/skills/resuman/`, then start a new session. Looking up resumes by company also needs the MCP server above.
 
 ## Roadmap
 

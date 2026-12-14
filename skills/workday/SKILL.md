@@ -1,6 +1,6 @@
 ---
 name: workday
-description: Split a resume into copy-pasteable Workday application fields (top 5 experience entries and a skills list). Use when the user types /workday or asks for a "workday split".
+description: Split a resume into copy-pasteable Workday application fields (top 5 experience entries and a skills list). Use when the user types /resuman:workday or /workday, or asks for a "workday split".
 argument-hint: "[company or resume file]"
 ---
 
