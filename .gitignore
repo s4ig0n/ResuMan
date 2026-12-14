@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+
+# personal data: application log and secrets stay local
+data/
+.env
